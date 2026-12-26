@@ -1,0 +1,5 @@
+Clean-copy test 2026-12-26: copied publish-1019 to /tmp/clean-1019 (no binaries),
+rebuilt from source, ran reduced-scale reproduction (1149: alpha=3/2 to 10^6;
+1138: x<=10^6; 1019: solve n<=7) matching packaged results, then
+verify.py PASS. Full-scale run.sh was executed in place for the packaged
+results; reduced clean-copy is a path/source test, not a full rerun.
